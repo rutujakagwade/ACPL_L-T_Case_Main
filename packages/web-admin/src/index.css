@@ -1,0 +1,52 @@
+/**
+ * Global CSS Reset and Base Styles
+ */
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #1a202c;
+  background-color: #f7fafc;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Theme Colors */
+  --primary-sky-blue: #4299e1;
+  --primary-sky-blue-light: #ebf8ff;
+  --primary-light-green: #48bb78;
+  --primary-light-green-light: #f0fff4;
+  --background-color: #f7fafc;
+  --text-color: #1a202c;
+  --text-muted: #718096;
+  --border-color: #e2e8f0;
+  --card-background: #ffffff;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Remove dark mode preferences - keep light theme only */
+

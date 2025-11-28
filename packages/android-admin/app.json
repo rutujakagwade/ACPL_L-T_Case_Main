@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Concur Admin",
+    "slug": "concur-admin",
+    "version": "2.1.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "entryPoint": "App.js",
+    "platforms": ["android"],
+    "primaryColor": "#2563EB",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.ssheavy.concur.admin",
+      "versionCode": 2,
+      "permissions": [
+        "android.permission.INTERNET",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    }
+  }
+}
+

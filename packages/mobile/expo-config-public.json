@@ -1,0 +1,66 @@
+﻿env: load .env
+env: export EXPO_PUBLIC_API_URL
+
+{
+  name: [32m'Concur'[39m,
+  slug: [32m'concur'[39m,
+  version: [32m'2.1.0'[39m,
+  orientation: [32m'portrait'[39m,
+  icon: [32m'./assets/icon.png'[39m,
+  userInterfaceStyle: [32m'light'[39m,
+  id: [32m'12345678-1234-1234-1234-123456789abc'[39m,
+  assetBundlePatterns: [
+    [32m'**/*'[39m
+  ],
+  plugins: [
+    [
+      [32m'expo-location'[39m,
+      {
+        locationAlwaysAndWhenInUsePermission: [32m'Allow Concur to use your location to track journeys.'[39m
+      }
+    ],
+    [
+      [32m'expo-image-picker'[39m,
+      {
+        photosPermission: [32m'Concur accesses your photos to let you attach expense proofs.'[39m,
+        cameraPermission: [32m'Concur accesses your camera to let you capture expense proofs.'[39m
+      }
+    ]
+  ],
+  owner: [32m'paradox96123'[39m,
+  description: [32m'FieldX Mobile - React Native app for field agents'[39m,
+  sdkVersion: [32m'49.0.0'[39m,
+  platforms: [
+    [32m'ios'[39m,
+    [32m'android'[39m
+  ],
+  ios: {
+    supportsTablet: [33mtrue[39m,
+    bundleIdentifier: [32m'com.ssheavy.concur'[39m,
+    infoPlist: {
+      NSLocationWhenInUseUsageDescription: [32m'Concur needs your location to track journeys and calculate distances.'[39m,
+      NSLocationAlwaysAndWhenInUseUsageDescription: [32m'Concur needs your location to track journeys and calculate distances.'[39m,
+      NSCameraUsageDescription: [32m'Concur needs camera access to capture expense proof photos.'[39m,
+      NSPhotoLibraryUsageDescription: [32m'Concur needs photo library access to attach expense proofs.'[39m
+    }
+  },
+  android: {
+    package: [32m'com.ssheavy.concur'[39m,
+    permissions: [
+      [32m'android.permission.ACCESS_FINE_LOCATION'[39m,
+      [32m'android.permission.ACCESS_COARSE_LOCATION'[39m,
+      [32m'android.permission.CAMERA'[39m,
+      [32m'android.permission.READ_EXTERNAL_STORAGE'[39m,
+      [32m'android.permission.WRITE_EXTERNAL_STORAGE'[39m,
+      [32m'android.permission.FOREGROUND_SERVICE'[39m,
+      [32m'android.permission.RECORD_AUDIO'[39m
+    ]
+  },
+  web: {},
+  extra: {
+    eas: {
+      projectId: [32m'767add42-d36d-4519-84e1-e1fa770dc05f'[39m
+    }
+  }
+}
+

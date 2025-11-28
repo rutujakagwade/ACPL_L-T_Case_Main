@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "Concur",
+    "slug": "concur-divyagarse",
+    "version": "2.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "id": "12345678-1234-1234-1234-123456789abc",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ssheavy.concur",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Concur needs your location to track journeys and calculate distances.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Concur needs your location to track journeys and calculate distances.",
+        "NSCameraUsageDescription": "Concur needs camera access to capture expense proof photos.",
+        "NSPhotoLibraryUsageDescription": "Concur needs photo library access to attach expense proofs."
+      }
+    },
+    "android": {
+      "package": "com.ssheavy.concur",
+      "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Concur to use your location to track journeys."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Concur accesses your photos to let you attach expense proofs.",
+          "cameraPermission": "Concur accesses your camera to let you capture expense proofs."
+        }
+      ]
+    ],
+    "owner": "divyagarse",
+    "extra": {
+      "eas": {},
+      "EXPO_PUBLIC_API_URL": "http://72.61.227.176:5001/api"
+    }
+  }
+}

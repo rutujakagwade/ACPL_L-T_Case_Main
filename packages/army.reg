@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\MyApp]
+"InstallPath"="C:\\Program Files\\Army Assessment system"
+"Version"="1.0.1"
+"FirstRun"=dword:00000001

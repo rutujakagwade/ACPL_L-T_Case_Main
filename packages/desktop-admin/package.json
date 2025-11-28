@@ -1,0 +1,61 @@
+{
+  "name": "fieldx-desktop-admin",
+  "version": "1.0.0",
+  "description": "FieldX Desktop Admin - Electron wrapper for web admin",
+  "main": "electron.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "npm run build:web && npm run build:electron",
+    "build:web": "cd ../web-admin && npm run build && npm run copy:dist",
+    "build:electron": "electron-builder --win --x64",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "keywords": [
+    "fieldx",
+    "desktop",
+    "admin",
+    "electron"
+  ],
+  "author": "FieldX Team",
+  "license": "MIT",
+  "dependencies": {
+    "electron-squirrel-startup": "^1.0.0"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.fieldx.desktop",
+    "productName": "FieldX Admin",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron.js",
+      "preload.js",
+      "dist/**/*",
+      "assets/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "FieldX Admin"
+    }
+  }
+}
+
